@@ -23,3 +23,6 @@ Analysis tools commonly used.
 - Fitting spectra using Gaussian Processes. Using max likelihood estimation we can try to find the most probably spectral shapes by fitting a parametric form for the spectra. This can in the future also help in mapping. 
 - Multiple linear regression to infer patterns of unmeasured variables.
 - Quantification of the vertical spectra. Klymak et al tried to this a bit, but largely open question as to how tracer shapes in the vertical are being set.
+
+**Extra:**
+- Turner angles. Ferrari and Rudnick find that the turner ratio is 1 (compensated) in the mixed layer at scales less than 10km, 2 at larger scales, and 2 below the mixed layer. They hypothesize that maybe it is only the large scale ratio that gets subducted into the interior, and sets the ratio in the interior (or alternatively it is double diffusion). The compensation at the surface is a result of the non-compensated fronts being quickly eroded away as mixing depends on density gradients. The compensated T/S gradients that are subducted get stirred and mixed. Regions that have weak compensation will also have a density gradient associated with it, so geostrophic stirring can't easily wipe this away.  

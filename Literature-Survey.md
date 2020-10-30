@@ -1,11 +1,12 @@
 This page provides an overview of other recent work around observations of submesoscales and ventilation that has come out for the Southern Ocean: 
+
 *Glider Based*
 - Du Plessis et al 2017: Submesoscale processes promote seasonal restratification in the subantarctic Ocean
 - Du Plessis et al 2019: Southern Ocean Seasonal Restratification Delayed by Submesoscale Wind-Front Interactions (impact of submesoscales on mixed layer stratification)
 - Giddy et al 202X (impact of submesoscales in MIZ) 
 
 *Argo Float Based*
-- 
+- as
 
 *Models* 
 - Balwada et al 2018 (impact of submesoscales on passive tracers)

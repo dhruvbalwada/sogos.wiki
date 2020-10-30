@@ -19,4 +19,4 @@ Analysis tools commonly used.
 
 - Variograms. We can look at space-time variograms, since they are the most amenable and least assumptive statistics about variability that can easily be plotted. 
 - Fitting spectra using Gaussian Processes. Using max likelihood estimation we can try to find the most probably spectral shapes by fitting a parametric form for the spectra. This can in the future also help in mapping. 
-
+- Multiple linear regression to infer patterns of unmeasured variables.

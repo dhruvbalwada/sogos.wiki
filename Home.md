@@ -11,6 +11,10 @@ Index:
 - [Literature Survey](https://github.com/dhruvbalwada/sogos/wiki/Literature-Survey)
 - [Analysis Tools](https://github.com/dhruvbalwada/sogos/wiki/Analysis-Tools)
 
+**Questions we can ask from SOGOS:**
+- Statistics of ...
+- Role of N2 at base of ML in tracer subduction? Can be attempted in models, but not with SOGOS - since SOGOS always sampled at time when N2 was high at the base of the ML.
+
 **Potential Papers:**
 - Submesoscale Spice and BGC tracer variability/spectra in the Antarctic Circumpolar Current
 - ???

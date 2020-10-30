@@ -11,5 +11,6 @@ Index:
 - [Literature Survey](https://github.com/dhruvbalwada/sogos/wiki/Literature-Survey)
 - [Analysis Tools](https://github.com/dhruvbalwada/sogos/wiki/Analysis-Tools)
 
-Potential Papers: 
-- 
+**Potential Papers:**
+- Submesoscale Spice and BGC tracer variability in the Antarctic Circumpolar Current
+- ???

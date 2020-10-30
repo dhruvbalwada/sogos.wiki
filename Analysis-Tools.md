@@ -1,0 +1,18 @@
+Analysis tools commonly used in 
+
+*Observational studies:*
+- Estimating PV to give a qualitative summary of instabilities. It is often done using only hydrography, but works better if velocities are also measured. 
+- Estimate heat fluxes due to instabilities. This also relies on hydrography, and uses different parameterizations of heat fluxes due to instabilities. These can then be compared to surface fluxes, to gauge relative importance. 
+- Estimate vertical velocities. This is a hard one. Siegelman et al showed that it can be quantified using only QG omega equation, SSH derived FSLE and hydrography. Might be more accurate if the glider drift is used to estimate velocities.
+- Tracer anomalies/ visual inspection. This is a qualitative tool, where the data is visually parsed and interesting looking tracer anomalies are found. 
+- Tracer Spectra. A quantitative estimate of the small-scale variance in tracers, can be then compared against theoretical estimates. 
+- Comparing Gradients. Some studies have compared PDFs of gradients across regions or seasons. It should be noted that this is exactly equivalent to looking at the distribution in the smallest possible bin of second order structure functions; and it makes more sense to look at the distribution of differences at different distances. This gives a quantitative sense of the multiscale structure. 
+- Turner angle. Quantify what fraction of density gradients result from temp vs salinity contributions. 
+
+*Models to help obs:* 
+- It is also useful to use a model to justify or refute the assumptions that might be made when approximating terms using observations (since some information is always missing). However, this is always questionable when using finite resolution models that have less variance than obs.
+
+
+
+** Questions we can ask from SOGOS: **
+- 

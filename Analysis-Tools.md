@@ -1,5 +1,6 @@
-Analysis tools commonly used in 
+Analysis tools commonly used.
 
+**Established: **
 *Observational studies:*
 - Estimating PV to give a qualitative summary of instabilities. It is often done using only hydrography, but works better if velocities are also measured. (issue: instability suggests little about non-linear evolution)
 - Estimate heat fluxes due to instabilities. This also relies on hydrography, and uses different parameterizations of heat fluxes due to instabilities. These can then be compared to surface fluxes, to gauge relative importance. 
@@ -13,6 +14,7 @@ Analysis tools commonly used in
 *Models to help obs:* 
 - It is also useful to use a model to justify or refute the assumptions that might be made when approximating terms using observations (since some information is always missing, and assumptions are needed) (issue: this is always questionable when using finite resolution models that have less variance than obs)
 
-**Questions we can ask from SOGOS:**
-- Statistics of ...
-- Role of N2 at base of ML in tracer subduction? Can be attempted in models, but not with SOGOS - since SOGOS always sampled at time when N2 was high at the base of the ML.
+**Experimental: **
+- Variograms. We can look at space-time variograms, since they are the most amenable and least assumptive statistics about variability that can easily be plotted. 
+- Fitting spectra using Gaussian Processes. Using max likelihood estimation we can try to find the most probably spectral shapes by fitting a parametric form for the spectra. This can in the future also help in mapping. 
+

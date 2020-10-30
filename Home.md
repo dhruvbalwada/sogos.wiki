@@ -12,5 +12,5 @@ Index:
 - [Analysis Tools](https://github.com/dhruvbalwada/sogos/wiki/Analysis-Tools)
 
 **Potential Papers:**
-- Submesoscale Spice and BGC tracer variability in the Antarctic Circumpolar Current
+- Submesoscale Spice and BGC tracer variability/spectra in the Antarctic Circumpolar Current
 - ???

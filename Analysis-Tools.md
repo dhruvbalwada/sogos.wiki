@@ -11,7 +11,7 @@ Analysis tools commonly used in
 - Tracer anomalies+mean gradient == length scales. Use them to quantify a diffusivity/proxy for the rate of stirring. 
 
 *Models to help obs:* 
-- It is also useful to use a model to justify or refute the assumptions that might be made when approximating terms using observations (since some information is always missing). However, this is always questionable when using finite resolution models that have less variance than obs.
+- It is also useful to use a model to justify or refute the assumptions that might be made when approximating terms using observations (since some information is always missing, and assumptions are needed) (issue: this is always questionable when using finite resolution models that have less variance than obs)
 
 **Questions we can ask from SOGOS:**
 - Statistics of ...

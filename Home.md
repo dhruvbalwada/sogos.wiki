@@ -15,10 +15,11 @@ Index:
 - Statistics of instabilities.
 - Relative role of instabilities in ML budgets
 
+**Potential Papers:**
+- Submesoscale Spice and BGC tracer variability/spectra in the Antarctic Circumpolar Current
+- ???
+
 **Others:**
 - Role of N2 at base of ML in tracer subduction? Can be attempted in models, but not with SOGOS - since SOGOS always sampled at time when N2 was high at the base of the ML.
 - Along isopycnal analysis of tracer subduction, and role of submesoscales in the idealized model.
 
-**Potential Papers:**
-- Submesoscale Spice and BGC tracer variability/spectra in the Antarctic Circumpolar Current
-- ???

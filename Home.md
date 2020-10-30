@@ -13,7 +13,7 @@ Index:
 
 **Questions we can ask and answer from SOGOS obs:**
 - Statistics of instabilities.
-- Relative role of instabilities in ML heat/stratification budgets. Might be interesting if the ML salinity has important role to play in setting the stratification, since the surface haline density fluxes might be weak. 
+- Relative role of instabilities in ML heat/stratification budgets. Might be interesting if the ML salinity has important role to play in setting the stratification, since the surface haline density fluxes might be weak. Johnson et al 2016 identified the ACC as a region where 
 - 
 
 **Potential Papers:**

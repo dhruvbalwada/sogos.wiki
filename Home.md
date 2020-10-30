@@ -13,7 +13,8 @@ Index:
 
 **Questions we can ask and answer from SOGOS obs:**
 - Statistics of instabilities.
-- Relative role of instabilities in ML budgets
+- Relative role of instabilities in ML heat/stratification budgets. Might be interesting if the ML salinity has important role to play in setting the stratification, since the surface haline density fluxes might be weak. 
+- 
 
 **Potential Papers:**
 - Submesoscale Spice and BGC tracer variability/spectra in the Antarctic Circumpolar Current
